@@ -1,0 +1,8 @@
+## Primeira consulta em app.py:
+`Atue como um Especialista em AppSec. Leia o arquivo app.py nesta pasta. Identifique se existe alguma vulnerabilidade crítica, explique como um atacante poderia explorá-la, cite a técnica correspondente no MITRE ATT&CK e reescreva o código corrigindo a falha de uma forma segura.`
+
+- Resposta do agente:
+``
+
+## Resposta do agente após ajustes no código:
+``
