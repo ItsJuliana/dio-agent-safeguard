@@ -1,10 +1,10 @@
-# Skills do DIO Agent
+# Skills do DIO Agent Safeguard
 
 ## O que é uma skill
 
 Uma **skill** é um guia passo a passo que ensina o agente a executar uma tarefa específica bem feita. Em vez de deixar o agente improvisar, a skill dá um processo claro a seguir.
 
-Cada skill fica em uma pasta com um arquivo `SKILL.md`, no formato do padrão aberto de skills para agentes. O que faz o DIO Agent usar a skill é o registro dela no `AGENTS.md`.
+Cada skill fica em uma pasta com um arquivo `SKILL.md`, no formato do padrão aberto de skills para agentes. O que faz o DIO Agent Safeguard usar a skill é o registro dela no `AGENTS.md`.
 
 ## Como o agente usa as skills
 
