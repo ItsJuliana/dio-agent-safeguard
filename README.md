@@ -50,7 +50,7 @@ O Safeguard utilizou a estrutura de arquivos do [DIO Agent](https://github.com/d
 
 - `agent/knowledge/security-basics.md`: guia básico contendo termos essenciais em cibersegurança, explicados de forma simples.
 
-- `files/`: contém os códigos verificados pelo agente para verificar se as modificações estavam surtindo efeito e seguindo a linha de raciocínio pretendida.
+- `files/`: contém os códigos verificados pelo agente para testar se as modificações estavam surtindo efeito e seguindo a linha de raciocínio pretendida.
 
 - `skills/vulnerability-analysis/SKILL.md`: nova skill adicionada para auxiliar no estudo e na análise de vulnerabilidades.
 
