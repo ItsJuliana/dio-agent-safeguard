@@ -6,7 +6,7 @@ O **DIO Agent Safeguard** é um agente de IA que acompanha você na sua jornada 
 
 ## 🔰 Objetivo do Safeguard
 
-O Safeguard foi desenvolvido inicialmente pela DIO. Porém, ao concluir um dos cursos sobre cibersegurança da plataforma, o projeto final consistia em criar um agente capaz de dar continuidade ao aprendizado, independentemente da área da cibersegurança em que o aluno busque se aprofundar.
+O Safeguard foi baseado no DIO Agent desenvolvido inicialmente pela DIO. Porém, ao concluir um dos cursos sobre cibersegurança da plataforma, o projeto final consistia em criar um agente capaz de dar continuidade ao aprendizado, independentemente da área da cibersegurança em que o aluno busque se aprofundar. Dessa ideia nasceu o Safeguard.
 
 Para isso, o agente recebeu uma nova skill de análise de vulnerabilidades e um guia básico na pasta `knowledge`, contendo conceitos essenciais de segurança da informação. Também foram realizadas modificações nas instruções e na personalidade do agente, direcionando seu funcionamento para o aprendizado em cibersegurança.
 
