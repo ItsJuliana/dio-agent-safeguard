@@ -1,4 +1,5 @@
 ## Primeira consulta em insecureapp.py:
+
 `Atue como um Especialista em AppSec. Leia o arquivo app.py nesta pasta. Identifique se existe alguma vulnerabilidade crítica, explique como um atacante poderia explorá-la, cite a técnica correspondente no MITRE ATT&CK e reescreva o código corrigindo a falha de uma forma segura.`
 
 - Resposta do agente:
@@ -27,3 +28,14 @@ https://attack.mitre.org/techniques/T1110/001/`
 
 - Resposta do agente:
 `Não encontrei vulnerabilidade crítica no `files/secureapp.py`. Ele usa consulta parametrizada e verifica hashes scrypt, então não há evidência de SQL Injection nem de comparação de senha em texto puro nessearquivo.`
+
+## Terceira consulta após ajustes no agente e adição de uma nova skill:
+`Quero analisar uma vulnerabilidade
+
+Tenho um servidor Ubuntu exposto na internet.
+Não sei por onde começar.`
+
+- Resposta do agente:
+`Vamos começar sem fazer varreduras nem testes que possam afetar o servidor. Não compartilhe o IP ou credenciais aqui.
+
+Você administra esse servidor ou tem autorização explícita para avaliar a segurança dele?`
